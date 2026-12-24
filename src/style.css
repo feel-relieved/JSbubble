@@ -1,0 +1,47 @@
+body {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #222;
+  background: #fff;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.wiersz {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+}
+
+input,
+button {
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+}
+
+#wynik {
+  font-size: 1.25rem;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+#komunikat {
+  color: #c00000;
+  overflow-wrap: anywhere;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.875rem;
+  color: #666;
+}
