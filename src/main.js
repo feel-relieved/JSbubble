@@ -1,4 +1,5 @@
 import { bubbleSort } from './bubbleSort.js';
+import { formatResult } from './formatResult.js';
 import { parseNumbers } from './parseNumbers.js';
 
 const pole = document.querySelector('#liczby');
@@ -19,5 +20,5 @@ document.querySelector('#formularz').addEventListener('submit', (zdarzenie) => {
   }
 
   const zamiany = bubbleSort(liczby);
-  wynik.textContent = `${liczby.join(' ')}\nLiczba zamian: ${zamiany}`;
+  wynik.textContent = formatResult(liczby, zamiany);
 });
