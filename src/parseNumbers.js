@@ -8,7 +8,7 @@ export function parseNumbers(tekst) {
 
   const liczby = [];
   for (const element of elementy) {
-    if (!/^-?\d+$/.test(element)) {
+    if (!/^[+-]?\d+$/.test(element)) {
       return { blad: `„${element}” nie jest liczbą całkowitą.` };
     }
 

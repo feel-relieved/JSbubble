@@ -6,6 +6,7 @@ describe('parseNumbers', () => {
     ['5 3 9 1', [5, 3, 9, 1]],
     ['7', [7]],
     ['-4 0 12', [-4, 0, 12]],
+    ['+5 -3', [5, -3]],
     ['  5   3\n9\t1  ', [5, 3, 9, 1]],
   ])('zamienia %j na liczby', (tekst, liczby) => {
     expect(parseNumbers(tekst)).toEqual({ liczby });
@@ -22,6 +23,8 @@ describe('parseNumbers', () => {
     ['3,5', '3,5'],
     ['1e3', '1e3'],
     ['5 -', '-'],
+    ['+', '+'],
+    ['+-5', '+-5'],
   ])('odrzuca %j', (tekst, element) => {
     expect(parseNumbers(tekst)).toEqual({ blad: `„${element}” nie jest liczbą całkowitą.` });
   });
